@@ -1,0 +1,14 @@
+update_interval_s: 60
+google_username: yourUsername
+google_master_token: someMasterToken
+todoist_api_token: todoistApiKey
+keep_lists:
+  - SomeList:
+      sync_labels: false
+google_tasks:
+  token_file: google_tasks_token.json
+  task_lists:
+    - My Tasks:
+        todoist_project: 'Life'
+        due_str_en: 'today'
+        add_label: 'Sync'

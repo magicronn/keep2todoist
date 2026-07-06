@@ -1,6 +1,6 @@
 update_interval_s: 60
 google_username: yourUsername
-google_password: canBeAnAppPassword
+google_master_token: aas_et/yourMasterToken # obtain with get_google_master_token.py, see README
 todoist_api_token: todoistApiKey
 healthcheck: # optional: configure some kind of healtcheck endpoint providing service monitoring, e.g. https://healthchecks.io/
   url: https://hc-ping.com/someuuid
@@ -22,3 +22,10 @@ keep_lists:  # list your keep lists on this level
       todoist_project: 'Shopping' # optional: you can choose a project for todoist here
   - Test:
       sync_labels: false
+google_tasks: # optional: also sweep google tasks lists into todoist (official api, see README)
+  token_file: google_tasks_token.json # optional: created by authorize_google_tasks.py, defaults to google_tasks_token.json
+  task_lists: # google tasks lists to transfer, mapped like keep_lists
+    - My Tasks:
+        todoist_project: 'Life' # optional: defaults to todoist inbox
+        due_str_en: 'today' # optional: you can set a due date in english here
+        add_label: 'Sync' # optional: add a label to transferred tasks

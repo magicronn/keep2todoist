@@ -31,4 +31,11 @@ def test_invalid_missing_option_config():
 def test_invalid_wrong_option_config():
     with pytest.raises(ConfigValidationError):
         cm = ConfigManager(schema, f'{test_config_root_folder}/invalid.wrong_option.yaml')
+
+def test_valid_google_tasks_config():
+    cm = ConfigManager(schema, f'{test_config_root_folder}/valid.google_tasks.yaml')
+
+def test_invalid_google_tasks_config():
+    with pytest.raises(ConfigValidationError):
+        cm = ConfigManager(schema, f'{test_config_root_folder}/invalid.google_tasks.yaml')
         

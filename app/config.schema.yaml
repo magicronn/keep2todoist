@@ -1,10 +1,11 @@
 update_interval_s: int(min=1, required=True)
 google_username: str(required=True)
-google_password: str(required=True)
+google_master_token: str(required=True)
 todoist_api_token: str(required=True)
 healthcheck: include('healthcheck_attributes', required=False)
 untitled_notes: include('untitled_notes_attributes', required=False)
 keep_lists: list(include('list_mapping'))
+google_tasks: include('google_tasks_attributes', required=False)
 ---
 list_mapping: map(include('list_mapping_attributes'))
 ---
@@ -21,3 +22,14 @@ healthcheck_attributes:
 untitled_notes_attributes:
   add_label: str(required=True)
   due_str_en: str(required=False)
+---
+google_tasks_attributes:
+  token_file: str(required=False)
+  task_lists: list(include('task_list_mapping'), required=True)
+---
+task_list_mapping: map(include('task_list_mapping_attributes'))
+---
+task_list_mapping_attributes:
+  todoist_project: str(required=False)
+  due_str_en: str(required=False)
+  add_label: str(required=False)

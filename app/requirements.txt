@@ -1,7 +1,10 @@
-gkeepapi==0.14.2
-todoist-api-python==2.1.2
-pyyaml==6.0.1
-yamale==4.0.4
-schedule==1.2.0
-pytest==7.4.0
-urllib3<2
+gkeepapi==0.16.0
+gpsoauth==2.0.0
+todoist-api-python==4.0.0
+pyyaml==6.0.3
+yamale==6.1.0
+schedule==1.2.2
+google-api-python-client==2.198.0
+google-auth==2.55.1
+google-auth-oauthlib==1.4.0
+pytest==9.1.1

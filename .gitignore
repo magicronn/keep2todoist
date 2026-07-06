@@ -129,6 +129,8 @@ dmypy.json
 .pyre/
 
 # config
+app/google_tasks_credentials.json
+app/google_tasks_token.json
 app/config.yaml
 app/config.my.yaml
 app/config.*.yaml

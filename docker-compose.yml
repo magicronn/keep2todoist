@@ -1,4 +1,3 @@
-version: '3'
 services:
   keep2todoist:
     container_name: keep2todoist
@@ -8,3 +7,7 @@ services:
       - type: bind
         source: ./app/config.yaml
         target: /app/config.yaml
+      # uncomment if you use the optional google tasks sweep:
+      # - type: bind
+      #   source: ./app/google_tasks_token.json
+      #   target: /app/google_tasks_token.json
